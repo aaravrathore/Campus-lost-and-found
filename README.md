@@ -42,7 +42,7 @@ modules/
   matching.py      weighted matching             (Siddhi Soni)
   report.py        report generation             (Siddhi Soni)
   storage.py       CSV read / write              (Pratik Vishal)
-templates/         HTML pages     static/  CSS
+
 data/              lost_items.csv, found_items.csv (sample records)
 tests/             unit tests (TC01-TC05 and more)
 ```

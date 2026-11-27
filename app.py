@@ -10,7 +10,7 @@ from modules.items import CATEGORIES, add_item, get_items, delete_item, update_s
 from modules.matching import find_matches
 from modules.report import build_report
 
-app = Flask(__name__)
+app = Flask(__name__, template_folder=os.path.dirname(os.path.abspath(__file__)))
 app.secret_key = os.environ.get("SECRET_KEY", "dev-only-change-me")
 KINDS = ("lost", "found")
 
